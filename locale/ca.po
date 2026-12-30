@@ -33,3 +33,70 @@ msgstr "Només estoc"
 msgctxt "selection:product.template,supply_on_production:"
 msgid "Stock First"
 msgstr "Primer estoc"
+
+msgctxt "field:product.template,supply_on_productions:"
+msgid "Supply On Productions"
+msgstr "Proveïment en produccions"
+
+msgctxt "field:product.template.supply_on_production,supply_on_production:"
+msgid "Supply On Production"
+msgstr "Proveïment en producció"
+
+msgctxt "field:product.template.supply_on_production,template:"
+msgid "Product Template"
+msgstr "Plantilla de producte"
+
+msgctxt "field:purchase.request,production_inputs:"
+msgid "Production Inputs"
+msgstr "Entrades de producció"
+
+msgctxt "field:stock.move,purchase_request:"
+msgid "Purchase Request"
+msgstr "Sol·licitud de compra"
+
+msgctxt "field:stock.move,supply_state:"
+msgid "Supply State"
+msgstr "Estat del proveïment"
+
+msgctxt "model:ir.action,name:act_purchase_request_form"
+msgid "Purchase Requests"
+msgstr "Sol·licituds de compra"
+
+msgctxt "model:ir.message,text:msg_supply_documents_in_progress"
+msgid ""
+"There are linked supply documents in progress. If you continue, they will "
+"remain active and will not be deleted."
+msgstr ""
+"Hi ha documents de proveïment vinculats en curs. Si continues, es mantindran"
+" actius i no s'eliminaran."
+
+msgctxt "model:product.template.supply_on_production,string:"
+msgid "Product Template Supply On Production"
+msgstr "Abastament de la plantilla de producte mitjançant producció"
+
+msgctxt ""
+"selection:product.template.supply_on_production,supply_on_production:"
+msgid "Only Purchases"
+msgstr "Només compres"
+
+msgctxt ""
+"selection:product.template.supply_on_production,supply_on_production:"
+msgid "Only Stock"
+msgstr "Només estoc"
+
+msgctxt ""
+"selection:product.template.supply_on_production,supply_on_production:"
+msgid "Stock First"
+msgstr "Prioritza l'estoc disponible"
+
+msgctxt "selection:stock.move,supply_state:"
+msgid "Cancelled"
+msgstr "Cancel·lat"
+
+msgctxt "selection:stock.move,supply_state:"
+msgid "Requested"
+msgstr "Sol·licitat"
+
+msgctxt "selection:stock.move,supply_state:"
+msgid "Supplied"
+msgstr "Subministrat"

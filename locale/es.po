@@ -33,3 +33,70 @@ msgstr "Solo stock"
 msgctxt "selection:product.template,supply_on_production:"
 msgid "Stock First"
 msgstr "Primero stock"
+
+msgctxt "field:product.template,supply_on_productions:"
+msgid "Supply On Productions"
+msgstr "Abastecimiento en producciones"
+
+msgctxt "field:product.template.supply_on_production,supply_on_production:"
+msgid "Supply On Production"
+msgstr "Abastecimiento en producción"
+
+msgctxt "field:product.template.supply_on_production,template:"
+msgid "Product Template"
+msgstr "Plantilla de producto"
+
+msgctxt "field:purchase.request,production_inputs:"
+msgid "Production Inputs"
+msgstr "Entradas de producción"
+
+msgctxt "field:stock.move,purchase_request:"
+msgid "Purchase Request"
+msgstr "Solicitud de compra"
+
+msgctxt "field:stock.move,supply_state:"
+msgid "Supply State"
+msgstr "Estado del abastecimiento"
+
+msgctxt "model:ir.action,name:act_purchase_request_form"
+msgid "Purchase Requests"
+msgstr "Solicitudes de compra"
+
+msgctxt "model:ir.message,text:msg_supply_documents_in_progress"
+msgid ""
+"There are linked supply documents in progress. If you continue, they will "
+"remain active and will not be deleted."
+msgstr ""
+"Hay documentos de abastecimiento vinculados en curso. Si continúa, se "
+"mantendrán activos y no se eliminarán."
+
+msgctxt "model:product.template.supply_on_production,string:"
+msgid "Product Template Supply On Production"
+msgstr "Abastecimiento de la plantilla de producto mediante producción"
+
+msgctxt ""
+"selection:product.template.supply_on_production,supply_on_production:"
+msgid "Only Purchases"
+msgstr "Solo compras"
+
+msgctxt ""
+"selection:product.template.supply_on_production,supply_on_production:"
+msgid "Only Stock"
+msgstr "Solo stock"
+
+msgctxt ""
+"selection:product.template.supply_on_production,supply_on_production:"
+msgid "Stock First"
+msgstr "Priorizar las existencias disponibles"
+
+msgctxt "selection:stock.move,supply_state:"
+msgid "Cancelled"
+msgstr "Cancelado"
+
+msgctxt "selection:stock.move,supply_state:"
+msgid "Requested"
+msgstr "Solicitado"
+
+msgctxt "selection:stock.move,supply_state:"
+msgid "Supplied"
+msgstr "Suministrado"
